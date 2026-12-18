@@ -424,12 +424,13 @@ function getHistoryPageNumbers(): (number | '...')[] {
         </svg>
       )}
     </div>
-    <div>
-      <p className="font-medium text-gray-800">{p.nom}</p>
-      {p.reference && <p className="text-xs text-gray-400">{p.reference}</p>}
-    </div>
+  
   </div>
 </td>
+<td>   <div>
+      <p className="font-medium text-gray-800">{p.nom}</p>
+      {p.reference && <p className="text-xs text-gray-400">{p.reference}</p>}
+    </div> </td>
                     
                       <td className="px-5 py-3.5 text-gray-500">
                         {p.categorie?.nom || '—'}
