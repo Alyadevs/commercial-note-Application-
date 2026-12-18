@@ -405,6 +405,7 @@ function getHistoryPageNumbers(): (number | '...')[] {
                   <th className="px-5 py-3.5 font-semibold text-right">Prix achat</th>
                   <th className="px-5 py-3.5 font-semibold text-right">Prix vente</th>
                   <th className="px-5 py-3.5 font-semibold text-right">Stock</th>
+                  <th className="px-5 py-3.5 font-semibold">État du stock</th>
                   <th className="px-5 py-3.5"></th>
                 </tr>
               </thead>
@@ -440,6 +441,8 @@ function getHistoryPageNumbers(): (number | '...')[] {
                       <td className="px-5 py-3.5 text-right font-medium text-gray-800">{p.prixVente.toFixed(2)}</td>
                       <td className="px-5 py-3.5 text-right whitespace-nowrap">
                         <span className="mr-2 font-semibold text-gray-800">{p.stock}</span>
+                        </td>
+                        <td>
                         <span className={`inline-flex px-2.5 py-1 rounded-full text-xs font-semibold ${badge.cls}`}>
                           {badge.label}
                         </span>
