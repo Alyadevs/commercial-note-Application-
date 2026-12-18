@@ -399,7 +399,10 @@ function getHistoryPageNumbers(): (number | '...')[] {
             <table className="w-full text-sm">
               <thead className="text-xs tracking-wide text-left text-gray-500 uppercase bg-gray-50">
                 <tr>
-                  <th className="px-5 py-3.5 font-semibold">Produit</th>
+                  <th className="px-5 py-3.5 font-semibold">Image</th>
+                   <th className="px-5 py-3.5 font-semibold">Produit</th>
+                  <th className="px-5 py-3.5 font-semibold">Référence</th>
+                 
                   <th className="px-5 py-3.5 font-semibold">Catégorie</th>
                   <th className="px-5 py-3.5 font-semibold text-right">Prix achat</th>
                   <th className="px-5 py-3.5 font-semibold text-right">Prix vente</th>
