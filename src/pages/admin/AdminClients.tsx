@@ -382,7 +382,7 @@ export default function AdminClients() {
               <label className="block text-xs font-medium text-gray-500 mb-1.5">Adresse</label>
               <input value={form.adresse} onChange={setField('adresse')} placeholder="Ex : Tunis, Cité Ennasr" className={inputClass} />
             </div>
-            {/* <div>
+            <div>
               <label className="block text-xs font-medium text-gray-500 mb-1.5">Commercial responsable *</label>
               <select required value={form.commercial} onChange={setField('commercial')} className={inputClass}>
                 <option value="">Choisir un commercial...</option>
@@ -392,7 +392,7 @@ export default function AdminClients() {
                   </option>
                 ))}
               </select>
-            </div> */}
+            </div> 
 
             {formError && (
               <p className="text-red-600 text-sm bg-red-50 border border-red-100 rounded-lg px-3 py-2">{formError}</p>
