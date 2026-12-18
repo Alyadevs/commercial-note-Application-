@@ -142,11 +142,11 @@ export default function AdminClients() {
     setFormError('');
     setSaving(true);
     const payload = {
-      nom: form.nom.trim(),
-      telephone: form.telephone.trim(),
-      adresse: form.adresse.trim(),
-      commercial: form.commercial,
-    };
+  nom: form.nom.trim(),
+  telephone: form.telephone.trim(),
+  adresse: form.adresse.trim(),
+  commercialId: form.commercial || '',
+};
     try {
       if (editing) await api.patch(`/clients/${editing._id}`, payload);
       else await api.post('/clients', payload);
@@ -283,13 +283,9 @@ export default function AdminClients() {
                     <td className="px-5 py-3.5 text-gray-500 whitespace-nowrap">{c.telephone || '—'}</td>
                     <td className="px-5 py-3.5 text-gray-500">{c.adresse || '—'}</td>
                     <td className="px-5 py-3.5">
-                      {comName(c) ? (
-                        <span className="text-gray-700">{comName(c)}</span>
-                      ) : (
-                        <span className="inline-flex text-xs text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full font-medium">
-                          Sans commercial
-                        </span>
-                      )}
+                    <span className="text-gray-700">
+  {comName(c) || 'Admin'}
+</span>
                     </td>
  
                     <td className="px-5 py-3.5">
@@ -384,7 +380,7 @@ export default function AdminClients() {
             </div>
             <div>
               <label className="block text-xs font-medium text-gray-500 mb-1.5">Commercial responsable *</label>
-              <select required value={form.commercial} onChange={setField('commercial')} className={inputClass}>
+             <select value={form.commercial} onChange={setField('commercial')}>
                 <option value="">Choisir un commercial...</option>
                 {selectableCommerciaux.map((u) => (
                   <option key={u._id} value={u._id}>
