@@ -401,8 +401,6 @@ function getHistoryPageNumbers(): (number | '...')[] {
                 <tr>
                   <th className="px-5 py-3.5 font-semibold">Image</th>
                    <th className="px-5 py-3.5 font-semibold">Produit</th>
-                  <th className="px-5 py-3.5 font-semibold">Référence</th>
-                 
                   <th className="px-5 py-3.5 font-semibold">Catégorie</th>
                   <th className="px-5 py-3.5 font-semibold text-right">Prix achat</th>
                   <th className="px-5 py-3.5 font-semibold text-right">Prix vente</th>
@@ -432,10 +430,7 @@ function getHistoryPageNumbers(): (number | '...')[] {
     </div>
   </div>
 </td>
-                      <td className="px-5 py-3.5">
-                        <p className="font-medium text-gray-800">{p.nom}</p>
-                        {p.reference && <p className="text-xs text-gray-400">{p.reference}</p>}
-                      </td>
+                    
                       <td className="px-5 py-3.5 text-gray-500">
                         {p.categorie?.nom || '—'}
                         {p.sousCategorie && <span className="text-gray-400"> › {p.sousCategorie.nom}</span>}
